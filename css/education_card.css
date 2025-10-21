@@ -1,0 +1,60 @@
+/** @format */
+
+.edu_wrapper {
+	transition: all 200ms;
+}
+.edu_wrapper:hover .education {
+	transform: scale(1.01) translateY(-5px);
+	box-shadow: 0px 10px 10px 3px rgba(0, 0, 0, 0.323);
+}
+
+.education {
+	color: var(--text-color);
+	background-color: var(--bg-color);
+	padding: 10px;
+	border-radius: 5px;
+	transition: inherit;
+}
+
+.edu_title {
+	color: var(--text-color);
+	font-weight: bold;
+	font-size: 30px;
+}
+
+.edu_place {
+	color: var(--text-color);
+	font-size: 24px;
+}
+
+.edu_duration {
+	display: flex;
+	flex-flow: row nowrap;
+	color: var(--text-color);
+	font-size: 20px;
+}
+
+.edu_separator {
+	content: "";
+	width: 100%;
+	margin: 5px 0;
+}
+
+.edu_blue {
+	background-color: var(--2-color);
+	box-shadow: 0 0 5px 0 var(--2-color);
+	height: 3px;
+}
+.edu_violet {
+	background-color: var(--3-color);
+	box-shadow: 0 0 5px 0 var(--3-color);
+	height: 2px;
+}
+
+.edu_description {
+	color: var(--text-color);
+}
+
+.edu_highlight {
+	box-shadow: inset 0 0 25px 0px var(--3-color);
+}

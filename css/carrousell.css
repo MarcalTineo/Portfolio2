@@ -1,0 +1,71 @@
+/** @format */
+
+.carrousell_wrapper {
+	overflow: hidden;
+}
+
+.carrousell_controls {
+	position: relative;
+	z-index: 10;
+	top: calc(-100%);
+	left: 0px;
+	display: grid;
+	grid-template-areas:
+		". . ."
+		"p . n"
+		". . .";
+	height: 100%;
+	width: 100%;
+	grid-template-columns: 50px auto 50px;
+	grid-template-rows: auto 50px auto;
+	transition: 200ms;
+}
+
+.carrousell_wrapper:hover .carrousell_controls_btn {
+	/* display: block; */
+	visibility: visible;
+}
+
+.carrousell_controls_btn {
+	background-color: rgba(0, 0, 0, 0.311);
+	visibility: hidden;
+	color: white;
+	transition: 200ms;
+}
+.carrousell_controls_btn:hover {
+	background-color: #000000b8;
+}
+
+.carrousell_next {
+	grid-area: n;
+	border-bottom-left-radius: 10px;
+	border-top-left-radius: 10px;
+}
+
+.carrousell_prev {
+	grid-area: p;
+	border-bottom-right-radius: 10px;
+	border-top-right-radius: 10px;
+}
+
+.carrousell_row {
+	height: 100%;
+	display: flex;
+	flex-flow: row nowrap;
+	position: relative;
+	top: 0px;
+	left: 0px;
+}
+
+.carrousell_img {
+	height: 100%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.carrousell_img > img {
+	height: 100%;
+	object-fit: cover;
+	width: 100%;
+}
