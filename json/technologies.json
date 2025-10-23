@@ -2,23 +2,30 @@
    "platforms": [
       {
          "name" : "Unity",
-         "image_path" : "Technologies/unity.svg"
+         "image_path" : "Technologies/unity.svg",
+         "highlight":true
       },
       {
          "name" : "Defold",
-         "image_path" : "Technologies/Defold.svg"
+         "image_path" : "Technologies/Defold.svg",
+         "highlight":false
+
       }
    ],
    "software" : [
       {
          "name" : "Adobe Photoshop",
-         "image_path" : "Technologies/Adobe_Ps.svg"
+         "image_path" : "Technologies/Adobe_Ps.svg",
+         "highlight":true
+
       }
    ],
    "languages" : [
       {
          "name" : "C Sharp",
-         "image_path" : "Technologies/C_sharp.svg"
+         "image_path" : "Technologies/C_sharp.svg",
+         "highlight":true
+
       }
    ]
 }

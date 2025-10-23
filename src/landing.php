@@ -12,8 +12,9 @@
    <link rel="stylesheet" href="css/project_card.css">
    <link rel="stylesheet" href="css/carrousell.css">
    <link rel="stylesheet" href="css/education_card.css">
+   <link rel="stylesheet" href="css/tech_card.css">
 
-   <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+   <!-- <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script> -->
 
 
    <script src="js/header.js" defer></script>
@@ -127,7 +128,7 @@
                   $languages = $data->languages;
                   ?>
                   <div>
-                     <div class="title2">
+                     <div class="title">
                         <h2>Platforms</h2>
                         <div class="underline"></div>
                      </div>
@@ -140,7 +141,7 @@
                      </div>
                   </div>
                   <div>
-                     <div class="title2">
+                     <div class="title">
                         <h2>Software</h2>
                         <div class="underline"></div>
                      </div>
@@ -153,7 +154,7 @@
                      </div>
                   </div>
                   <div>
-                     <div class="title2">
+                     <div class="title">
                         <h2>Languages</h2>
                         <div class="underline"></div>
                      </div>

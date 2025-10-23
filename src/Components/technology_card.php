@@ -3,6 +3,6 @@
 ?>
 
 <div class="tech_wrapper <?= $tech->highlight ? "tech_highlight" : "" ?>">
-   <img src="<?= $tech->image_path ?>" alt="<?= $tech->name ?>">
+   <img src="img/<?= $tech->image_path ?>" alt="<?= $tech->name ?>">
    <p><?= $tech->name ?></p>
 </div>
