@@ -1,0 +1,41 @@
+{
+   "education":[
+      {
+         "id": 0,
+         "title": "Grau en disseny i producció de videojocs",
+         "place" : "Universitat Pompeu Fabra (Tecnocampus)",
+         "first_year" : "2018",
+         "last_year": "2023",
+         "description" : "",
+         "highlight" : true
+      },
+      {
+         "id": 1,
+         "title": "Desenvolupament d'aplicacions amb tecnologia web",
+         "place" : "CIEF Reus",
+         "first_year" : "2025",
+         "last_year": "",
+         "description" : "En aquest curs he desenvolupat les meves capacitats per desenvolupar en l'entorn client amb HTML, CSS i Javascript. Però sobretot s'a prioritzat el treball en entorn servidor utilitzant PHP.",
+         "highlight" : false
+      },
+      {
+         "id": 2,
+         "title": "Batxillerat (Tecnològic)",
+         "place" : "INS Torredembarra",
+         "first_year" : "2016",
+         "last_year": "2018",
+         "description" : "",
+         "highlight" : false
+      },
+      {
+         "id": 3,
+         "title": "Monitor de Lleure",
+         "place" : "Escola Forca",
+         "first_year" : "2020",
+         "last_year": "",
+         "description" : "",
+         "highlight" : false
+      }
+      
+   ]
+}

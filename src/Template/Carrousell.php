@@ -1,3 +1,6 @@
+<?php
+//Necessita un array $images amb les rutes de les imatges a mostrar.
+?>
 <div class="carrousell_wrapper" id="test">
    <div class="carrousell_row">
       <?php
@@ -10,18 +13,6 @@
       }
       ?>
 
-      <!-- <div class="carrousell_img">
-         <img src="../img/Adobe_Ai.svg" alt="">
-      </div>
-      <div class="carrousell_img">
-         <img src="../img/Adobe_Ps.svg" alt="">
-      </div>
-      <div class="carrousell_img">
-         <img src="../img/Adobe_Pt.svg" alt="">
-      </div>
-      <div class="carrousell_img">
-         <img src="../img/Adobe_xd.svg" alt="">
-      </div> -->
    </div>
    <div class="carrousell_controls">
       <div class="carrousell_prev carrousell_controls_btn">

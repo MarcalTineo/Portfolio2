@@ -96,10 +96,17 @@
             </div>
             <div id="education_grid">
                <?php
-               require "Components/education_card.php";
-               require "Components/education_card.php";
-               require "Components/education_card.php";
-               require "Components/education_card.php";
+               //load education data
+               $file_path = "json/education.json";
+               if (file_exists($file_path)) {
+                  $data = file_get_contents($file_path);
+                  $educations = json_decode($data);
+                  foreach ($educations->education as $edu) {
+                     include "Components/education_card.php";
+                  }
+               } else {
+                  echo "Failed to load file: education.json";
+               }
                ?>
             </div>
          </section>
