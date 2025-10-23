@@ -115,6 +115,62 @@
                <h1>Technologies</h1>
                <div class="underline"></div>
             </div>
+            <div id="technologies_grid">
+               <?php
+               //load technologies data
+               $file_path = "json/technologies.json";
+               if (file_exists($file_path)) {
+                  $data_json = file_get_contents($file_path);
+                  $data = json_decode($data_json);
+                  $platforms = $data->platforms;
+                  $software = $data->software;
+                  $languages = $data->languages;
+                  ?>
+                  <div>
+                     <div class="title2">
+                        <h2>Platforms</h2>
+                        <div class="underline"></div>
+                     </div>
+                     <div class="tech_grid">
+                        <?php
+                        foreach ($platforms as $tech) {
+                           include "Components/technology_card.php";
+                        }
+                        ?>
+                     </div>
+                  </div>
+                  <div>
+                     <div class="title2">
+                        <h2>Software</h2>
+                        <div class="underline"></div>
+                     </div>
+                     <div class="tech_grid">
+                        <?php
+                        foreach ($software as $tech) {
+                           include "Components/technology_card.php";
+                        }
+                        ?>
+                     </div>
+                  </div>
+                  <div>
+                     <div class="title2">
+                        <h2>Languages</h2>
+                        <div class="underline"></div>
+                     </div>
+                     <div class="tech_grid">
+                        <?php
+                        foreach ($languages as $tech) {
+                           include "Components/technology_card.php";
+                        }
+                        ?>
+                     </div>
+                  </div>
+
+                  <?php
+               }
+               ?>
+
+            </div>
          </section>
          <section id="contact">
             <div class="title">

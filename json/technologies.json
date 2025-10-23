@@ -1,0 +1,24 @@
+{
+   "platforms": [
+      {
+         "name" : "Unity",
+         "image_path" : "Technologies/unity.svg"
+      },
+      {
+         "name" : "Defold",
+         "image_path" : "Technologies/Defold.svg"
+      }
+   ],
+   "software" : [
+      {
+         "name" : "Adobe Photoshop",
+         "image_path" : "Technologies/Adobe_Ps.svg"
+      }
+   ],
+   "languages" : [
+      {
+         "name" : "C Sharp",
+         "image_path" : "Technologies/C_sharp.svg"
+      }
+   ]
+}
