@@ -1,0 +1,74 @@
+{
+   "projects" :[
+      {
+         "name": "Bitcoin Miner Idle Game",
+         "dev_platform": {
+            "name" : "Defold",
+            "image_path":"Defold.svg"
+         },
+         "technologies" : [
+            "Lua.svg",
+            "aseprite.svg",
+            "protools.svg"
+         ],
+         "description" :"Farm Bitcoins to upgrade your set-up so you can farm more Bitcoins. \nUpgrade your computer up to five times for a faster click-production. Buy and upgrade items that will produce per second and see how far can you go without breaking the game!\nThis is a short game developed by two students during our first encounter with Defold Engine. This game was developed in less than two weeks.\nAll assets are original. Sprites and animations made in Aseprite. Sound made in BeepBox.co & ProTools",
+         "my_job" : "",
+         "images" : [
+            "bitcoin_miner/0.png",
+            "bitcoin_miner/1.png",
+            "bitcoin_miner/2.png"
+         ],
+         "user_platforms" : [
+            {
+               "name" : "Web",
+               "image_path" : "web.svg"
+            },
+            {
+               "name" : "Windows",
+               "image_path" : "Windows.svg"
+            }
+         ],
+         "published_platform":{
+            "name" : "Itch.io",
+            "image_path" : "Itch.svg",
+            "link" : "https://marcaltineo.itch.io/bitcoinminer-idle-game"
+         }
+      },
+      {
+         "name": "Balls of Steel",
+         "dev_platform": {
+            "name" : "Unity",
+            "image_path":"unity.svg"
+         },
+         "technologies" : [
+            "C_Sharp.svg",
+            "Autodesk_3ds_Max.svg",
+            "Adobe_Pt.svg",
+            "fmod.svg",
+            "Adobe_Ps.svg"
+         ],
+         "description" :"This is the story of Hiroshi, a yakuza boss who lost everything gambling at the pachinko. Now he is going to take revenge on the other clan's pachinko club and get all his money back.\nWill you be able to get back all your money and save your clan's reputation?",
+         "my_job" : "",
+         "images" : [
+            "balls_of_steel/0.png",
+            "balls_of_steel/1.jpg",
+            "balls_of_steel/2.png",
+            "balls_of_steel/3.png",
+            "balls_of_steel/4.png"
+         ],
+         "user_platforms" : [
+            {
+               "name" : "Windows",
+               "image_path" : "Windows.svg"
+            }
+         ],
+         "published_platforms":[
+            {
+            "name" : "Itch.io",
+            "image_path" : "Itch.svg",
+            "link" : "https://marcaltineo.itch.io/bitcoinminer-idle-game"
+            }
+         ]
+      }
+   ]
+}

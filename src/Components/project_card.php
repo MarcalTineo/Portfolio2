@@ -1,19 +1,20 @@
+<?php
+//must be provided with a $project variable object 
+?>
+
 <div class="project_wrapper">
    <div class="project">
       <div class="carrousell_wrapper project_img">
          <div class="carrousell_row">
-            <div class="carrousell_img">
-               <img src="/Portfolio/public/img/Technologies/Adobe_Ai.svg" alt="">
-            </div>
-            <div class="carrousell_img">
-               <img src="/Portfolio/public/img/Technologies/Adobe_Ps.svg" alt="">
-            </div>
-            <div class="carrousell_img">
-               <img src="/Portfolio/public/img/Technologies/Adobe_Pt.svg" alt="">
-            </div>
-            <div class="carrousell_img">
-               <img src="/Portfolio/public/img/Technologies/Adobe_xd.svg" alt="">
-            </div>
+            <?php
+            foreach ($project->images as $image) {
+               ?>
+               <div class="carrousell_img">
+                  <img src="img/Projects/<?= $image ?>" alt="">
+               </div>
+               <?php
+            }
+            ?>
          </div>
          <div class="carrousell_controls">
             <div class="carrousell_prev carrousell_controls_btn">
@@ -32,28 +33,21 @@
             </div>
          </div>
       </div>
-      <p class="project_title">Balls of Steel</p>
+      <p class="project_title"><?= $project->name ?></p>
       <div class="project_platform">
          <div class="project_platform_item">
-            <img src="/Portfolio/public/img/Technologies/unity.svg" alt="">
-            <p>Unity</p>
+            <img src="img/Technologies/<?= $project->dev_platform->image_path ?>"
+               alt="<?= $project->dev_platform->name ?>">
+            <p><?= $project->dev_platform->name ?></p>
          </div>
       </div>
-      <p class="project_description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore commodi debitis
-         explicabo magnam a ex sunt voluptatum. Consequatur quia sunt unde ab sapiente magnam ad nesciunt expedita
-         libero,
-         quo iure voluptatum mollitia fugiat laboriosam quasi dicta illum necessitatibus molestiae quam minus fugit!
-         Necessitatibus ipsam, consectetur voluptatum maxime est cum optio error, totam, quaerat molestiae numquam quam!
-         Temporibus aperiam ratione maxime impedit excepturi, quam vitae tempora culpa in recusandae quasi hic libero.
-      </p>
+      <p class="project_description"><?= $project->description ?></p>
       <div class="project_technology_stack">
-         <img src="/Portfolio/public/img/Technologies/Defold.svg" alt="">
-         <img src="/Portfolio/public/img/Technologies/C_sharp.svg" alt="">
-         <img src="/Portfolio/public/img/Technologies/CPP.svg" alt="">
-         <img src="/Portfolio/public/img/Technologies/Unity.svg" alt="">
-         <img src="/Portfolio/public/img/Technologies/Adobe_Ps.svg" alt="">
-         <img src="/Portfolio/public/img/Technologies/Adobe_Ps.svg" alt="">
-         <img src="/Portfolio/public/img/Technologies/Adobe_Ps.svg" alt="">
+         <?php
+         foreach ($project->technologies as $value) {
+            echo '<img src="img/Technologies/' . $value . '" alt="">';
+         }
+         ?>
       </div>
    </div>
 </div>
