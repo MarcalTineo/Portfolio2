@@ -54,20 +54,10 @@
             <?php endif; ?>
          </div>
       </div>
+      <div class="edu_separator"></div>
 
       <p class="edu_description">
          <?= htmlspecialchars($edu->description) ?>
       </p>
-
-      <?php if (!empty($edu->skills) && is_array($edu->skills)): ?>
-         <div class="edu_skills mt-5 pt-4 border-t border-white/10 flex flex-wrap gap-1.5">
-            <?php foreach ($edu->skills as $skill): ?>
-               <span class="text-[11px] font-mono px-2.5 py-1 rounded-md"
-                  style="background: rgba(26, 188, 156, 0.12); color: var(--2-color); border: 1px solid rgba(26, 188, 156, 0.25);">
-                  <?= htmlspecialchars($skill) ?>
-               </span>
-            <?php endforeach; ?>
-         </div>
-      <?php endif; ?>
    </div>
 </div>

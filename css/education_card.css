@@ -18,7 +18,7 @@
    display: flex;
    align-items: start;
    justify-content: space-between;
-   margin-bottom: 20px;
+   margin-bottom: 10px;
 }
 
 .edu_title {
@@ -70,7 +70,9 @@
 .edu_separator {
    content: "";
    width: 100%;
-   margin: 5px 0;
+   margin: 10px 0;
+   height: 1px;
+   background: linear-gradient(90deg, transparent, var(--2-color), var(--3-color), transparent);
 }
 
 .edu_description {
