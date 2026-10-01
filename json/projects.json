@@ -69,6 +69,40 @@
             "link" : "https://marcaltineo.itch.io/bitcoinminer-idle-game"
             }
          ]
+      },
+      {
+         "name": "Rick and Morty API",
+         "dev_platform": {
+            "name" : "Web",
+            "image_path":"web.svg"
+         },
+         "technologies" : [
+            "php.svg",
+            "HTML5.svg",
+            "CSS3.svg"
+         ],
+         "description" :"This is the story of Hiroshi, a yakuza boss who lost everything gambling at the pachinko. Now he is going to take revenge on the other clan's pachinko club and get all his money back.\nWill you be able to get back all your money and save your clan's reputation?",
+         "my_job" : "",
+         "images" : [
+            "rickandmory_api/0.png",
+            "rickandmory_api/1.png",
+            "rickandmory_api/2.png",
+            "rickandmory_api/3.png"
+         ],
+         "user_platforms" : [
+            {
+               "name" : "Web",
+               "image_path" : "web.svg"
+            }
+         ],
+         "published_platforms":[
+            {
+            "name" : "Web",
+            "image_path" : "web.svg",
+            "link" : "https://marcaltineo.alwaysdata.net/RickandMortyAPI"
+            }
+         ]
       }
+
    ]
 }
