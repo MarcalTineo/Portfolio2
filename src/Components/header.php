@@ -1,7 +1,7 @@
 <header>
    <nav>
       <ul>
-         <a class="nav_button" id="nav_aboutme" href="#about_me">
+         <a class="nav_button" id="nav_aboutme" href="#landing">
             <li>ABOUT ME</li>
          </a>
          <a class="nav_button" id="nav_projects" href="#projects">

@@ -20,6 +20,7 @@
 
    <script src="js/header.js" defer></script>
    <script src="js/img_carrousell.js" defer></script>
+   <script src="js/project_links.js" defer></script>
 </head>
 
 <body>
@@ -38,7 +39,7 @@
                </p>
                <div class="actions">
                   <a class="btn primary" href="#projects">Ver proyectos</a>
-                  <a class="btn" href="/cv.pdf" download>Descargar CV</a>
+                  <a class="btn" href="https://drive.proton.me/urls/1F4H2JS94M#z3Oh8bvXJme4" download>Descargar CV</a>
                </div>
             </div>
 
@@ -46,16 +47,18 @@
                <p class="availability"><span class="dot"></span>Disponible para nuevos proyectos</p>
                <dl>
                   <div>
-                     <dt>Ubicación</dt>
+                     <dt>Location</dt>
                      <dd>Tarragona, Catalunya</dd>
                   </div>
                   <div>
-                     <dt>Idiomas</dt>
+                     <dt>Languages</dt>
                      <dd>Català · Castellano · English</dd>
                   </div>
                   <div>
                      <dt>Stack habitual</dt>
-                     <dd class="tags"><span>JavaScript</span><span>HTML/CSS</span><span>Node</span><span>SQL</span></dd>
+                     <dd class="tags">
+                        <span>Unity</span><span>JavaScript</span><span>HTML/CSS</span><span>SQL</span>
+                     </dd>
                   </div>
                </dl>
             </aside>

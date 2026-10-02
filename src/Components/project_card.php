@@ -3,7 +3,8 @@
 ?>
 
 <div class="project_wrapper">
-   <div class="project">
+
+   <div class="project" data-url="<?php echo $project->published_platforms[0]->link ?>">
       <div class="carrousell_wrapper project_img">
          <div class="carrousell_row">
             <?php
@@ -50,4 +51,5 @@
          ?>
       </div>
    </div>
+
 </div>

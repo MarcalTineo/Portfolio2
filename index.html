@@ -20,6 +20,7 @@
 
    <script src="js/header.js" defer></script>
    <script src="js/img_carrousell.js" defer></script>
+   <script src="js/project_links.js" defer></script>
 </head>
 
 <body>
@@ -27,7 +28,7 @@
       <header>
    <nav>
       <ul>
-         <a class="nav_button" id="nav_aboutme" href="#about_me">
+         <a class="nav_button" id="nav_aboutme" href="#landing">
             <li>ABOUT ME</li>
          </a>
          <a class="nav_button" id="nav_projects" href="#projects">
@@ -58,7 +59,7 @@
                </p>
                <div class="actions">
                   <a class="btn primary" href="#projects">Ver proyectos</a>
-                  <a class="btn" href="/cv.pdf" download>Descargar CV</a>
+                  <a class="btn" href="https://drive.proton.me/urls/1F4H2JS94M#z3Oh8bvXJme4" download>Descargar CV</a>
                </div>
             </div>
 
@@ -66,16 +67,18 @@
                <p class="availability"><span class="dot"></span>Disponible para nuevos proyectos</p>
                <dl>
                   <div>
-                     <dt>Ubicación</dt>
+                     <dt>Location</dt>
                      <dd>Tarragona, Catalunya</dd>
                   </div>
                   <div>
-                     <dt>Idiomas</dt>
+                     <dt>Languages</dt>
                      <dd>Català · Castellano · English</dd>
                   </div>
                   <div>
                      <dt>Stack habitual</dt>
-                     <dd class="tags"><span>JavaScript</span><span>HTML/CSS</span><span>Node</span><span>SQL</span></dd>
+                     <dd class="tags">
+                        <span>Unity</span><span>JavaScript</span><span>HTML/CSS</span><span>SQL</span>
+                     </dd>
                   </div>
                </dl>
             </aside>
@@ -88,7 +91,14 @@
             <div id="projects_grid">
                
 <div class="project_wrapper">
-   <div class="project">
+
+   <div class="project" data-url="
+Warning: Undefined property: stdClass::$published_platforms in C:\wamp64\www\Portfolio2\src\Components\project_card.php on line 7
+
+Warning: Trying to access array offset on null in C:\wamp64\www\Portfolio2\src\Components\project_card.php on line 7
+
+Warning: Attempt to read property "link" on null in C:\wamp64\www\Portfolio2\src\Components\project_card.php on line 7
+">
       <div class="carrousell_wrapper project_img">
          <div class="carrousell_row">
                            <div class="carrousell_img">
@@ -133,9 +143,11 @@ All assets are original. Sprites and animations made in Aseprite. Sound made in 
       <div class="project_technology_stack">
          <img src="img/Technologies/Lua.svg" alt=""><img src="img/Technologies/aseprite.svg" alt=""><img src="img/Technologies/protools.svg" alt="">      </div>
    </div>
+
 </div>
 <div class="project_wrapper">
-   <div class="project">
+
+   <div class="project" data-url="https://marcaltineo.itch.io/bitcoinminer-idle-game">
       <div class="carrousell_wrapper project_img">
          <div class="carrousell_row">
                            <div class="carrousell_img">
@@ -184,9 +196,11 @@ Will you be able to get back all your money and save your clan's reputation?</p>
       <div class="project_technology_stack">
          <img src="img/Technologies/C_sharp.svg" alt=""><img src="img/Technologies/Autodesk_3ds_Max.svg" alt=""><img src="img/Technologies/Adobe_Pt.svg" alt=""><img src="img/Technologies/fmod.svg" alt=""><img src="img/Technologies/Adobe_Ps.svg" alt="">      </div>
    </div>
+
 </div>
 <div class="project_wrapper">
-   <div class="project">
+
+   <div class="project" data-url="https://marcaltineo.alwaysdata.net/RickandMortyAPI">
       <div class="carrousell_wrapper project_img">
          <div class="carrousell_row">
                            <div class="carrousell_img">
@@ -232,6 +246,7 @@ Will you be able to get back all your money and save your clan's reputation?</p>
       <div class="project_technology_stack">
          <img src="img/Technologies/php.svg" alt=""><img src="img/Technologies/HTML5.svg" alt=""><img src="img/Technologies/CSS3.svg" alt="">      </div>
    </div>
+
 </div>            </div>
          </section>
          <section id="education">
@@ -240,24 +255,7 @@ Will you be able to get back all your money and save your clan's reputation?</p>
                <div class="underline"></div>
             </div>
             <div id="education_grid">
-               <!-- <div class="edu_wrapper">
-   <div class="education edu_highlight">
-      <div class="edu_title">Grau en disseny i producció de videojocs</div>
-      <div class="edu_separator edu_blue"></div>
-      <div class="edu_place">Universitat Pompeu Fabra (Tecnocampus)</div>
-      <div class="edu_duration">
-         <p class="edu_first_year">2018</p>
-                     <p>&nbsp&#9679&nbsp</p>
-            <p class="edu_last_year">2023</p>
-                  </div>
-      <div class="edu_separator edu_violet"></div>
-      <div class="edu_description">
-         Lorem Ipsum dolor sit amet ergo sum      </div>
-   </div>
-</div> -->
-
-<!-- Redesign Concept 1: Modern Sleek Glass & Glow -->
-<div class="edu_wrapper">
+               <div class="edu_wrapper">
    <div class="edu_card is_highlight">
       <div class="edu_header">
          <div>
@@ -287,22 +285,7 @@ Will you be able to get back all your money and save your clan's reputation?</p>
       <p class="edu_description">
          Lorem Ipsum dolor sit amet ergo sum      </p>
    </div>
-</div><!-- <div class="edu_wrapper">
-   <div class="education ">
-      <div class="edu_title">Desenvolupament d'aplicacions amb tecnologia web</div>
-      <div class="edu_separator edu_blue"></div>
-      <div class="edu_place">CIEF Reus</div>
-      <div class="edu_duration">
-         <p class="edu_first_year">2025</p>
-               </div>
-      <div class="edu_separator edu_violet"></div>
-      <div class="edu_description">
-         En aquest curs he desenvolupat les meves capacitats per desenvolupar en l'entorn client amb HTML, CSS i Javascript. Però sobretot s'a prioritzat el treball en entorn servidor utilitzant PHP.      </div>
-   </div>
-</div> -->
-
-<!-- Redesign Concept 1: Modern Sleek Glass & Glow -->
-<div class="edu_wrapper">
+</div><div class="edu_wrapper">
    <div class="edu_card ">
       <div class="edu_header">
          <div>
@@ -328,24 +311,7 @@ Will you be able to get back all your money and save your clan's reputation?</p>
       <p class="edu_description">
          En aquest curs he desenvolupat les meves capacitats per desenvolupar en l&#039;entorn client amb HTML, CSS i Javascript. Però sobretot s&#039;a prioritzat el treball en entorn servidor utilitzant PHP.      </p>
    </div>
-</div><!-- <div class="edu_wrapper">
-   <div class="education ">
-      <div class="edu_title">Batxillerat (Tecnològic)</div>
-      <div class="edu_separator edu_blue"></div>
-      <div class="edu_place">INS Torredembarra</div>
-      <div class="edu_duration">
-         <p class="edu_first_year">2016</p>
-                     <p>&nbsp&#9679&nbsp</p>
-            <p class="edu_last_year">2018</p>
-                  </div>
-      <div class="edu_separator edu_violet"></div>
-      <div class="edu_description">
-               </div>
-   </div>
-</div> -->
-
-<!-- Redesign Concept 1: Modern Sleek Glass & Glow -->
-<div class="edu_wrapper">
+</div><div class="edu_wrapper">
    <div class="edu_card ">
       <div class="edu_header">
          <div>
@@ -372,22 +338,7 @@ Will you be able to get back all your money and save your clan's reputation?</p>
       <p class="edu_description">
                </p>
    </div>
-</div><!-- <div class="edu_wrapper">
-   <div class="education ">
-      <div class="edu_title">Monitor de Lleure</div>
-      <div class="edu_separator edu_blue"></div>
-      <div class="edu_place">Escola Forca</div>
-      <div class="edu_duration">
-         <p class="edu_first_year">2020</p>
-               </div>
-      <div class="edu_separator edu_violet"></div>
-      <div class="edu_description">
-               </div>
-   </div>
-</div> -->
-
-<!-- Redesign Concept 1: Modern Sleek Glass & Glow -->
-<div class="edu_wrapper">
+</div><div class="edu_wrapper">
    <div class="edu_card ">
       <div class="edu_header">
          <div>
