@@ -32,10 +32,9 @@
          <section id="landing">
             <div class="intro">
                <h1>Marçal<br>Tineo Estevez</h1>
-               <p class="role">Desarrollador Unity & web full stack</p>
+               <p class="role">Videogame & full stack developer</p>
                <p class="bio">
-                  Diseño y programo webs y aplicaciones que se ven bien y funcionan rápido.
-                  Me gusta cuidar los detalles, desde la base de datos hasta la animación del botón.
+                  This site is currently in construction, it may be incomplete or some errors
                </p>
                <div class="actions">
                   <a class="btn primary" href="#projects">Ver proyectos</a>
@@ -65,7 +64,7 @@
          </section>
          <section id="projects">
             <div class="title">
-               <h1>Projects</h1>
+               <h1>Featured Projects</h1>
                <div class="underline"></div>
             </div>
             <div id="projects_grid">

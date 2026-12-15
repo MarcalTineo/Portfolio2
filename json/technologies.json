@@ -18,6 +18,60 @@
          "image_path" : "Technologies/Adobe_Ps.svg",
          "highlight":true
 
+      },
+      {
+         "name" : "Adobe Illustrator",
+         "image_path" : "Technologies/Adobe_Ai.svg",
+         "highlight":false
+
+      },
+      {
+         "name" : "Substance Painter",
+         "image_path" : "Technologies/Adobe_Pt.svg",
+         "highlight":false
+
+      },
+      {
+         "name" : "Adobe XD",
+         "image_path" : "Technologies/Adobe_xd.svg",
+         "highlight":false
+
+      },
+      {
+         "name" : "Aseprite",
+         "image_path" : "Technologies/aseprite.svg",
+         "highlight":false
+
+      },
+      {
+         "name" : "Audacity",
+         "image_path" : "Technologies/audacity.svg",
+         "highlight":false
+
+      },
+      {
+         "name" : "Autodesk 3DS Max",
+         "image_path" : "Technologies/Autodesk_3ds_Max.svg",
+         "highlight":true
+
+      },
+      {
+         "name" : "Protools",
+         "image_path" : "Technologies/protools.svg",
+         "highlight":false
+
+      },
+      {
+         "name" : "FMOD",
+         "image_path" : "Technologies/fmod.svg",
+         "highlight":false
+
+      },
+      {
+         "name" : "Affinity",
+         "image_path" : "Technologies/Affinity.svg",
+         "highlight":false
+
       }
    ],
    "languages" : [
@@ -25,6 +79,42 @@
          "name" : "C Sharp",
          "image_path" : "Technologies/C_sharp.svg",
          "highlight":true
+
+      },
+      {
+         "name" : "C++",
+         "image_path" : "Technologies/CPP.svg",
+         "highlight":true
+
+      },
+      {
+         "name" : "Javascript",
+         "image_path" : "Technologies/Javascript.svg",
+         "highlight":true
+
+      },
+      {
+         "name" : "Lua",
+         "image_path" : "Technologies/Lua.svg",
+         "highlight":false
+
+      },
+      {
+         "name" : "HTML",
+         "image_path" : "Technologies/HTML5.svg",
+         "highlight":false
+
+      },
+      {
+         "name" : "CSS",
+         "image_path" : "Technologies/CSS3.svg",
+         "highlight":false
+
+      },
+      {
+         "name" : "PHP",
+         "image_path" : "Technologies/php.svg",
+         "highlight":false
 
       }
    ]

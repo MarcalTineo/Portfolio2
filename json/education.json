@@ -1,21 +1,30 @@
 {
    "education":[
       {
+         "id": 5,
+         "title": "C++ Advanced",
+         "place" : "Cisco Networking Academy",
+         "first_year" : "Present",
+         "last_year": "",
+         "description" : "I'm currently self studying to take the C++ Professional Certificate exam.",
+         "highlight" : true
+      },
+      {
          "id": 0,
-         "title": "Grau en disseny i producció de videojocs",
+         "title": "Bachelor's Degree in Video Game Design and Production",
          "place" : "Universitat Pompeu Fabra (Tecnocampus)",
          "first_year" : "2018",
          "last_year": "2023",
-         "description" : "Lorem Ipsum dolor sit amet ergo sum",
+         "description" : "This degree gave me a base of understanding of software development at all levels, it was oriented at viedeogames, but the learnings can be applied in other areas. It was a very transversal education, learning usefull skills in software development as UI design, User experience, testing and quality assurance, marketing, managing production, managing teams. Every year a big group project was made developing a videogame in 3 months with a team of 5 or 6, and that was the best time to put to the test every skill learned that year, as the games were judged by industry people at the end. For the final thesis of the degree I focused on studying procedural generation using grammars and it was awarded the highest grade.",
          "highlight" : true
       },
       {
          "id": 1,
-         "title": "Desenvolupament d'aplicacions amb tecnologia web",
+         "title": "Web application development",
          "place" : "CIEF Reus",
          "first_year" : "2025",
          "last_year": "",
-         "description" : "En aquest curs he desenvolupat les meves capacitats per desenvolupar en l'entorn client amb HTML, CSS i Javascript. Però sobretot s'a prioritzat el treball en entorn servidor utilitzant PHP.",
+         "description" : "In this course I developed my skills in client-side development with HTML, CSS and JavaScript. However, the main priority was server-side work using PHP, working with databases and consuming APIs.",
          "highlight" : false
       },
       {
